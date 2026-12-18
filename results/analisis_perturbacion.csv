@@ -1,0 +1,4 @@
+Algoritmo,F1 Base,F1 con 30% Degradación,Caída Relativa (%)
+SVM Lineal (LinearSVC),0.7133,0.6745,5.43
+"KNN (k=11, cosine)",0.6594,0.616,6.58
+Árbol de Decisión (max_depth=8),0.6867,0.6578,4.22

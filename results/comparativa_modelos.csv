@@ -1,0 +1,4 @@
+Algoritmo,Accuracy,Precision,Recall,F1-Score,T. Entrenamiento (s),T. Inferencia (s),Explicabilidad
+SVM Lineal (LinearSVC),0.7493,0.6805,0.7493,0.7133,3.0066,0.0011,Alto (coeficientes)
+"KNN (k=11, cosine)",0.7047,0.6422,0.7047,0.6594,0.0083,0.4226,Bajo
+Árbol de Decisión (max_depth=8),0.7213,0.6658,0.7213,0.6867,0.0428,0.001,Alto (reglas)
